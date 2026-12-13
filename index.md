@@ -20,7 +20,32 @@ I’ve just recently made this big change, so I’m inexperienced yet very excit
 
 ## Career Goals
 
-For now, my main goal is to land a job in the year after graduation in a data science field that I am interested in . It’s a pretty generic goal, but I wanted to keep it that way as I am just at the start of my data science journey. To get there, I’m taking a variety of classes in different STEM fields to land on one I like so I can focus more on getting a job for it. So far I’ve taken a psychology class, and I plan to take classes in environmental science and economics in the future so that I get a good idea of which to pursue further. Once I have a good sample of a lot of different fields, I'll change my goal to reflect the field I choose. Along the way, I also want to do at least one data science project every summer with the skills I've learned that previous school year. Additionally, I want to find someone in data science either to collaborate with me on a project or simply a network connection that could land me an opportunity later. Previously, I've done a lot of going with the flow in my time as a CompSci student, so I'm going to make the most out of the rest of my college time with a new major, and these goals reflect this shift in attitude.
+### The Goal
+In the year after graduation, land a data science job in a field of my choice
+through personal connections and targeted development of technical skills.
+
+This goal may feel a little generic, but I’m leaving it open to any changes in focus that I
+may have. I learned from the Venn diagram/reflection that the day to day work can be
+very different among data science jobs, so I wanted to find a field I’m interested in first.
+This also addresses the gap in my skills/resume of not doing much of anything to
+develop myself and my career before this point. I want to actively work towards finding a
+field I enjoy learning about and pursuing it as a result of that action. I also would like to
+pursue skills in the technical side of things, and I know which skills to target (Microsoft
+office, data management, communication) because of the aforementioned Venn
+diagram assignment.
+
+In the short term, I’d like to complete a project next summer that utilizes all of the skills I
+will have learned in the year prior, which will continuously bolster the portfolio that I
+started in this course. This is the plan for every summer as well, to continuously test
+myself and my knowledge. In the midterm, I’d like to find the field that I want to pursue
+to address the skill gap of self development in my resume. This term, I took a
+psychology class which I really enjoyed, so it’s in consideration. In the future I plan to
+take several courses exploring different fields, and in the end I will find what I want to
+do. In the long term, I want to build a network of at least 20 people/collaborators on
+projects that I can bolster my portfolio with and/or potentially land an opportunity
+because of those connections. The github page I’ve been building throughout the
+course is basically the foundation for my network, so I hope to use it effectively in the
+next few years.
 
 ## Projects
 
